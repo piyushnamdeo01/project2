@@ -1,4 +1,4 @@
 # newprojecct 
-this project was created from locol sysytem
+This project was created from locAl System .
 
-crete
+created by Piyush 
